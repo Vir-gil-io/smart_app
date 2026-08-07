@@ -1,0 +1,55 @@
+import 'package:smart_app/models/movie.dart';
+import 'package:flutter/material.dart';
+
+List<Movie> mockMovies = [
+  Movie(
+    title: 'Interestelar',
+    year: '2014',
+    genre: 'Sci_Fi',
+    rating: 4.7,
+    description: 'Consequat nisi adipisicing ex excepteur nostrud aute enim cupidatat incididunt.',
+    color1: Colors.red[400],
+    color2: Colors.red[800],
+    icon: Icons.rocket_launch,
+  ),
+  Movie(
+    title: 'El Origen',
+    year: '2010',
+    genre: 'Sci_Fi',
+    rating: 4.5,
+    description: 'Consequat nisi adipisicing ex excepteur nostrud aute enim cupidatat incididunt.',
+    color1: Colors.blue[400],
+    color2: Colors.blue[800],
+    icon: Icons.local_bar,
+  ),
+  Movie(
+    title: 'El Origen',
+    year: '2010',
+    genre: 'Sci_Fi',
+    rating: 4.5,
+    description: 'Consequat nisi adipisicing ex excepteur nostrud aute enim cupidatat incididunt.',
+    color1: Colors.blue[400],
+    color2: Colors.blue[800],
+    icon: Icons.local_bar,
+  ),
+  Movie(
+    title: 'El Origen',
+    year: '2010',
+    genre: 'Sci_Fi',
+    rating: 4.5,
+    description: 'Consequat nisi adipisicing ex excepteur nostrud aute enim cupidatat incididunt.',
+    color1: Colors.blue[400],
+    color2: Colors.blue[800],
+    icon: Icons.local_bar,
+  ),
+  Movie(
+    title: 'El Origen',
+    year: '2010',
+    genre: 'Sci_Fi',
+    rating: 4.5,
+    description: 'Consequat nisi adipisicing ex excepteur nostrud aute enim cupidatat incididunt.',
+    color1: Colors.blue[400],
+    color2: Colors.blue[800],
+    icon: Icons.local_bar,
+  ),
+];
