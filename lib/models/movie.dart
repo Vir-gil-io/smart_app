@@ -6,8 +6,8 @@ class Movie{
   final String genre;
   final double rating;
   final String description;
-  final Color color1;
-  final Color color2;
+  final Color? color1;
+  final Color? color2;
   final IconData icon;
 
   Movie({
