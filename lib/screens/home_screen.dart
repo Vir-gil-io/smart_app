@@ -1,5 +1,8 @@
+import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:smart_app/data/mock_movies.dart';
+import 'package:smart_app/widgets/movie_card.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -33,14 +36,23 @@ class HomeScreen extends StatelessWidget {
                   gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                     crossAxisCount: 4,
                     mainAxisSpacing: 24,
-                    crossAxisSpacing: 24,
+                    crossAxisSpacing: 18,
                     childAspectRatio: 0.75
                   ),
                   itemCount: mockMovies.length,
                   itemBuilder: (context, index) {
                     final movie = mockMovies[index];
-                    return Center(
-                      child: Text(movie.title),
+                    return FadeInUp(
+                      child: Container(
+                        padding: EdgeInsets.symmetric(horizontal: 10),
+                        child: MovieCard(
+                          movie: movie,
+                          onSelect: () {
+                            context.push('/detail');
+                          },
+                          autofocus: index == 0
+                        ),
+                      )
                     );
                   }
                 )

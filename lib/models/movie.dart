@@ -6,9 +6,10 @@ class Movie{
   final String genre;
   final double rating;
   final String description;
-  final Color? color1;
-  final Color? color2;
+  final Color color1;
+  final Color color2;
   final IconData icon;
+  final String posterUrl;
 
   Movie({
     required this.title,
@@ -18,6 +19,7 @@ class Movie{
     required this.description, 
     required this.color1, 
     required this.color2, 
-    required this.icon
+    required this.icon,
+    required this.posterUrl,
   });
 }
