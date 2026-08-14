@@ -48,7 +48,7 @@ class HomeScreen extends StatelessWidget {
                         child: MovieCard(
                           movie: movie,
                           onSelect: () {
-                            context.push('/detail');
+                            context.push('/detail', extra: movie);
                           },
                           autofocus: index == 0
                         ),
